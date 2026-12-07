@@ -1,5 +1,9 @@
 # Flutter Widgetz
 
+## [17.0.3]
+
+- Update dependencies.
+
 ## [17.0.2]
 
 - Update dependencies.
