@@ -40,4 +40,4 @@ updates:
       semver-patch-days: 7
     ignore:
       - dependency-name: "*"
-        versions: ["< 1.0.0"]
+        update-types: ["version-update:semver-major"]
