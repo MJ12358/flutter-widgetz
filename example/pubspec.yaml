@@ -10,15 +10,15 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  flutter_extensionz: 6.0.1
+  flutter_extensionz: ^6.0.0
   # flutter_extensionz:
   #   path: ../../flutter_extensionz
-  flutter_themez: 5.0.1
+  flutter_themez: ^5.0.0
   # flutter_themez:
   #   path: ../../flutter_themez
   flutter_widgetz:
     path: ../.
-  material_ui: 1.2.0
+  material_ui: ^1.2.0
 
 dev_dependencies:
   dart_lintz: 2.2.0
