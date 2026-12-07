@@ -18,8 +18,14 @@ updates:
     open-pull-requests-limit: 5
     groups:
       monthly-batch:
-        patterns:
-          - "*"
+        update-types:
+          - "minor"
+          - "patch"
+    cooldown:
+      default-days: 7
+      semver-major-days: 30
+      semver-minor-days: 14
+      semver-patch-days: 7
   # Dart packages (pub)
   - package-ecosystem: "pub"
     directories:
