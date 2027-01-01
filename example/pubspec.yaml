@@ -18,7 +18,7 @@ dependencies:
   #   path: ../../flutter_themez
   flutter_widgetz:
     path: ../.
-  material_ui: ^1.2.0
+  material_ui: ^1.14.0
 
 dev_dependencies:
   dart_lintz: 2.2.0
